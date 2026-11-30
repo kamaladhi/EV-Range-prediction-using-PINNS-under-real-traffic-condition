@@ -4,13 +4,64 @@
 [![PyTorch](https://img.shields.io/badge/Framework-PyTorch-red.svg)]()
 [![SUMO](https://img.shields.io/badge/Simulator-SUMO-orange.svg)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)]()
+[![Journal](https://img.shields.io/badge/Journal-Neural%20Computing%20%26%20Applications-purple.svg)](https://doi.org/10.1007/s00521-026-12400-9)
+[![DOI](https://img.shields.io/badge/DOI-10.1007%2Fs00521--026--12400--9-blue.svg)](https://doi.org/10.1007/s00521-026-12400-9)
+[![Springer](https://img.shields.io/badge/Publisher-Springer%20Nature-brightgreen.svg)](https://rdcu.be/rgEwHnfxdiqan)
 
+---
 
+## 📄 Published Journal Paper
+
+> **This repository accompanies the following peer-reviewed journal publication:**
+
+### 🏷️ Paper Title
+**Hybrid attention-enhanced physics-informed neural framework for accurate electric vehicle range prediction**
+
+### 👥 Authors
+**K. R. Jeevakamal** · **Rayappa David Amar Raj** · **Archana Pallakonda** · **Rama Muni Reddy Yanamala**
+
+### 📰 Journal Details
+
+| Field        | Details                                                                                 |
+|-------------|-----------------------------------------------------------------------------------------|
+| **Journal**  | Neural Computing and Applications                                                       |
+| **Publisher**| Springer Nature (Springer-Verlag London Ltd.)                                           |
+| **Volume / Article** | Vol. 38, Article No. 714 (2026)                                               |
+| **DOI**      | [10.1007/s00521-026-12400-9](https://doi.org/10.1007/s00521-026-12400-9)               |
+| **Received** | 24 October 2025                                                                         |
+| **Accepted** | 10 July 2026                                                                            |
+| **Published Online** | 31 August 2026                                                                  |
+| **Access**   | [Read via Springer SharedIt](https://rdcu.be/rgEwHnfxdiqan)                            |
+
+### 📝 Abstract
+
+> Precise range estimation is considered one of the key elements in promoting electric car adoption, as it helps to avoid range anxiety. Traditional range estimation methods utilizing combinations of physics-based approaches and machine learning demonstrate some shortcomings, among which are unrealistic prediction values, poor generalizability, and insufficient physical interpretation. This paper presents an approach that utilizes the **Physics-Informed Neural Networks (PINNs)** method. The physics-informed neural network approach implies adding physical laws, such as energy conservation and equations of motion, which describe battery dynamics, to the process of training the neural network for predicting the driving range. Physics-Informed Neural Networks produce state-of-charge (SoC), power consumption, and range predictions while focusing on physical consistency by applying constraints to the model output of SoC, power, and rate. Experiments were carried out with real-life **BMW i3** driving ranges and evaluated in a simulation traffic environment using **SUMO**. It was shown that the proposed PINN outperforms traditional neural networks in terms of accuracy (mean absolute errors): **SoC MAE = 3.39%** and **Power MAE = 0.01 kW**. Moreover, the use of an attention mechanism emphasizes the role played by recent driving behavior in improving the predictive performance. The fusion of domain expertise with deep learning ensures that the proposed framework is more robust, physically meaningful, and relevant to practical application.
+
+**Keywords:** Electric vehicle · Physics-Informed Neural Network · State of Charge · Range estimation · Deep learning
+
+### 📌 Cite This Work
+
+If you use this code or find this research helpful, please cite:
+
+```bibtex
+@article{jeevakamal2026hybrid,
+  title     = {Hybrid attention-enhanced physics-informed neural framework for accurate electric vehicle range prediction},
+  author    = {Jeevakamal, K. R. and {Rayappa David Amar Raj} and Pallakonda, Archana and {Rama Muni Reddy Yanamala}},
+  journal   = {Neural Computing and Applications},
+  volume    = {38},
+  pages     = {714},
+  year      = {2026},
+  publisher = {Springer Nature},
+  doi       = {10.1007/s00521-026-12400-9},
+  url       = {https://doi.org/10.1007/s00521-026-12400-9}
+}
+```
 
 ---
 
 ## Table of Contents
 - [EV Range Prediction using Physics‑Informed Neural Networks (PINNs) — *with Real‑Traffic Simulation*](#ev-range-prediction-using-physicsinformed-neural-networks-pinns--with-realtraffic-simulation)
+  - [📄 Published Journal Paper](#-published-journal-paper)
   - [Table of Contents](#table-of-contents)
   - [Overview](#overview)
   - [🧩 Architecture](#-architecture)
