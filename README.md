@@ -357,6 +357,9 @@ aux_power_kw: 0.8
 ##  License
 
 This project is licensed under the **MIT License** — free for research, development, and educational use.
+NOTE: This license applies to the source code only.
+The accompanying journal paper is © Springer Nature 2026.
+
 
 ---
 
